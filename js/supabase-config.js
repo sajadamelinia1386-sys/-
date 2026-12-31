@@ -4,7 +4,7 @@
 
 const SUPABASE_URL = "https://wdhmchllgtbkefoiaqok.supabase.co";
 
-const SUPABASE_ANON_KEY = "کلید Publishable خودت";
+const SUPABASE_ANON_KEY = "sb_publishable_bHUx37nEb7kfxGpKVru0sw_pE_dSq6m";
 
 const supabaseClient = window.supabase.createClient(
     SUPABASE_URL,
